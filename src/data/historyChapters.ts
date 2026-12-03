@@ -1,0 +1,801 @@
+import { ChapterData } from '../types/syllabus';
+
+export const HISTORY_CHAPTERS: ChapterData[] = [
+  {
+    id: 'ch-1',
+    number: 1,
+    title: 'The Rise of Nationalism in Europe',
+    subject: 'History',
+    bookName: 'India and the Contemporary World – II',
+    ncertChapterRef: 'NCERT Code 1066 · Ch. 1',
+    examStatus: 'Board Exam (Full Chapter)',
+    isBoardEvaluated: true,
+    bigPicture:
+      'Europe shifted from dynastic multi-national empires to modern nation-states between 1789 and 1871. Triggered by the French Revolution, shaped by Napoleonic reforms, contested by 1815 conservatism and 1848 liberal revolutions, nationalism culminated in the top-down unifications of Italy and Germany and exploded into Balkan rivalry before 1914.',
+    masterNotes: {
+      sections: [
+        {
+          heading: '1. French Revolution (1789) & Napoleonic Code (1804)',
+          points: [
+            '**Frédéric Sorrieu (1848)**: 4-print utopian vision of democratic and social republics marching past the Statue of Liberty.',
+            '**Collective identity tools**: *la patrie* (fatherland), *le citoyen* (citizen), tricolour flag, Estates General renamed **National Assembly**, hymns, martyrs commemorated, centralised administrative system, uniform weights/measures, French replaced regional dialects.',
+            '**Civil Code of 1804 (Napoleonic Code)**: Abolished privileges based on birth, established equality before the law, secured right to property, simplified administration, abolished feudal system and serfdom, removed guild restrictions.',
+            '**Reaction**: Initially welcomed as harbingers of liberty, later resented due to **increased taxation, censorship, and forced conscription**.',
+          ],
+        },
+        {
+          heading: '2. Liberalism, Conservatism (1815) & Revolutions (1830–1848)',
+          points: [
+            '**Liberal Nationalism**: Stood for freedom of the individual, equality before law, government by consent, end of autocracy/clerical privileges, and **free markets** (led to **Zollverein, 1834**, customs union led by Prussia abolishing tariff barriers and cutting currencies from 30+ to 2).',
+            '**Treaty of Vienna (1815)**: Hosted by Austrian Chancellor **Duke Metternich** after Napoleon’s defeat; restored Bourbon dynasty in France, set up barrier states around France, left 39-state German Confederation untouched.',
+            '**Giuseppe Mazzini**: Born in Genoa (1805); founded **Young Italy** (Marseilles) and **Young Europe** (Berne). Metternich called him *"the most dangerous enemy of our social order"*.' ,
+            '**Age of Revolutions (1830–1848)**: July 1830 France (Louis Philippe); **Greek War of Independence** (Treaty of Constantinople, **1832**); **1848 Frankfurt Parliament** in Church of St Paul drafted a constitution for a German nation headed by a monarch subject to a parliament—rejected by **Friedrich Wilhelm IV** of Prussia.',
+          ],
+        },
+        {
+          heading: '3. Unification of Germany, Italy & Britain; Visualising the Nation',
+          points: [
+            '**Germany (1866–1871)**: Engineered by Prussian Chief Minister **Otto von Bismarck** via 3 wars over 7 years (Denmark, Austria, France). **Kaiser William I** proclaimed German Emperor at **Hall of Mirrors, Versailles** in January **1871**.',
+            '**Italy (1859–1870)**: Divided into 7 states; only **Sardinia-Piedmont** ruled by an Italian princely house. **Cavour** (diplomacy + France alliance defeated Austria in 1859), **Garibaldi** (Red Shirts marched into South Italy/Two Sicilies in 1860). **Victor Emmanuel II** proclaimed king of united Italy in **1861**.',
+            '**Britain ("Strange Case")**: No sudden upheaval; gradual parliamentary dominance via **Act of Union (1707)** uniting England & Scotland into UK, suppressing Scottish Highlanders and incorporating Ireland (**1801**).',
+            '**Allegories & Balkans**: **Marianne** (France: red cap, tricolour, cockade) and **Germania** (Germany: crown of oak leaves = heroism, broken chains = freedom, sword = readiness to fight). **Balkans** (Slavs under weakening Ottoman Empire) became Europe’s explosive powder keg of Big Power rivalry leading to WWI (1914).',
+          ],
+        },
+      ],
+      tables: [
+        {
+          caption: 'Key Allegorical Symbols of Germania (CBSE Favourite)',
+          headers: ['Attribute / Symbol', 'Significance in NCERT'],
+          rows: [
+            ['Broken chains', 'Being freed from oppression'],
+            ['Breastplate with eagle', 'Symbol of the German empire — strength'],
+            ['Crown of oak leaves', 'Heroism'],
+            ['Sword & Olive branch around sword', 'Readiness to fight & Willingness to make peace'],
+            ['Black, red and gold tricolour', 'Flag of liberal-nationalists in 1848'],
+            ['Rays of the rising sun', 'Beginning of a new era'],
+          ],
+        },
+        {
+          caption: 'Architects of European Unification',
+          headers: ['Nation', 'Key Leader(s) & Role', 'Culmination Year'],
+          rows: [
+            ['Germany', 'Otto von Bismarck ("Blood & Iron", 3 wars) & Kaiser William I', 'Jan 1871 (Versailles)'],
+            ['Italy', 'Mazzini (ideology), Cavour (diplomacy), Garibaldi (Red Shirts)', '1861 (Victor Emmanuel II)'],
+            ['Great Britain', 'English Parliament (Act of Union 1707; Ireland 1801)', '1707 / 1801'],
+          ],
+        },
+      ],
+      memoryHooks: [
+        {
+          label: 'Chronology Hook',
+          text: '1789 (French Rev) → 1804 (Napoleonic Code) → 1815 (Vienna Congress) → 1832 (Treaty of Constantinople) → 1834 (Zollverein) → 1848 (Frankfurt Parliament) → 1861 (Italy United) → 1871 (Germany United).',
+        },
+        {
+          label: 'Romanticism Definition',
+          text: 'A cultural movement (Johann Gottfried Herder: Das Volk & Volksgeist) that used folk songs, poetry, and dances—plus Karol Kurpinski’s operas/mazurka in Poland—to build shared national sentiment.',
+        },
+      ],
+    },
+    mapWork: {
+      applicable: false,
+      marksNote: '0 Marks on India Outline Map (History Map Work is strictly from Chapter 2: Nationalism in India).',
+      summary: 'No India map pointing items from Chapter 1, though CBSE asks picture/source-based questions on Sorrieu’s print, Germania, and Europe’s 1815 Congress map.',
+      stateGroups: [],
+    },
+    recap30Sec: [
+      'Sorrieu (1848) imagined democratic republics; 1789 French Revolution introduced la patrie, le citoyen, and uniform laws.',
+      'Napoleonic Code (1804) abolished birth privileges and feudalism; Zollverein (1834) removed 30+ currencies down to 2.',
+      'Vienna Congress (1815, Metternich) restored monarchies; Mazzini founded Young Italy & Young Europe.',
+      'Bismarck unified Germany (1871, Versailles); Cavour + Garibaldi unified Italy (1861); Britain unified via 1707 Act of Union.',
+      'Balkans (under Ottoman control) triggered nationalist & imperialist rivalries leading to World War I.',
+    ],
+    mcqs: [
+      {
+        id: 'ch1-q1',
+        number: 1,
+        type: 'Direct NCERT',
+        question: 'Which treaty recognised Greece as an independent nation in 1832?',
+        options: [
+          'Treaty of Vienna',
+          'Treaty of Versailles',
+          'Treaty of Constantinople',
+          'Act of Union',
+        ],
+        correctIndex: 2,
+        explanation: 'The Treaty of Constantinople of 1832 formally recognised Greece as an independent nation.',
+      },
+      {
+        id: 'ch1-q2',
+        number: 2,
+        type: 'Direct NCERT',
+        question: 'What was the main objective of the Zollverein formed in 1834 at the initiative of Prussia?',
+        options: [
+          'To restore the Bourbon monarchy in France',
+          'To abolish tariff barriers and reduce currencies from over thirty to two',
+          'To grant universal adult suffrage across German states',
+          'To establish a common military alliance against Russia',
+        ],
+        correctIndex: 1,
+        explanation: 'Zollverein was a customs union that abolished tariff barriers and reduced German currencies from over 30 to 2.',
+      },
+      {
+        id: 'ch1-q3',
+        number: 3,
+        type: 'Assertion-Reason',
+        question: 'Read Assertion (A) and Reason (R) carefully and choose the correct option.',
+        assertion: 'In Britain, the formation of the nation-state was not the result of a sudden upheaval or revolution.',
+        reason: 'The English Parliament seized power from the monarchy in 1688 and forged a United Kingdom through the Act of Union (1707).',
+        options: [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is not the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.',
+        ],
+        correctIndex: 0,
+        explanation: 'Britain’s unification was a long-drawn parliamentary process anchored in 1688 and the 1707 Act of Union.',
+      },
+      {
+        id: 'ch1-q4',
+        number: 4,
+        type: 'Statement / Match',
+        question: 'Arrange the following events in chronological order: (I) Frankfurt Parliament (II) Unification of Italy (III) Napoleonic Code (IV) Congress of Vienna',
+        options: [
+          'III – IV – I – II',
+          'IV – III – I – II',
+          'III – I – IV – II',
+          'I – III – IV – II',
+        ],
+        correctIndex: 0,
+        explanation: 'Napoleonic Code (1804) → Congress of Vienna (1815) → Frankfurt Parliament (1848) → Unification of Italy (1861).',
+      },
+      {
+        id: 'ch1-q5',
+        number: 5,
+        type: 'Map / Source Clue',
+        question: 'In Philipp Veit’s painting of Germania (1848), what does the olive branch wrapped around the sword signify?',
+        options: [
+          'Beginning of a new era',
+          'Heroism in battle',
+          'Willingness to make peace',
+          'Being freed from dynastic chains',
+        ],
+        correctIndex: 2,
+        explanation: 'In the NCERT attributes table, the olive branch around the sword symbolises willingness to make peace.',
+      },
+    ],
+  },
+  {
+    id: 'ch-2',
+    number: 2,
+    title: 'Nationalism in India',
+    subject: 'History',
+    bookName: 'India and the Contemporary World – II',
+    ncertChapterRef: 'NCERT Code 1066 · Ch. 2',
+    examStatus: 'Board Exam (Full Chapter + 2-Mark Map)',
+    isBoardEvaluated: true,
+    bigPicture:
+      'Anti-colonial struggle forged shared Indian nationalism under Mahatma Gandhi. Moving from local Satyagrahas (Champaran, Kheda, Ahmedabad) to the Non-Cooperation Movement (1921–22) and Civil Disobedience Movement (1930–34), diverse classes—peasants, tribals, workers, industrialists, and women—interpreted Swaraj differently while wrestling with communal limits.',
+    masterNotes: {
+      sections: [
+        {
+          heading: '1. WWI Impact, Satyagraha & Rowlatt Act (1915–1919)',
+          points: [
+            '**WWI Economic Shock**: Huge defence expenditure, custom duties raised, income tax introduced, prices doubled (1913–18), forced recruitment, 1918–21 crop failure & influenza epidemic (12–13 million dead).',
+            '**Satyagraha**: Soul-force grounded in **truth and non-violence**. Three early wins: **Champaran (1917)** indigo planters (Bihar), **Kheda (1917)** crop-failure revenue relaxation (Gujarat), **Ahmedabad (1918)** cotton mill workers.',
+            '**Rowlatt Act (1919)**: Passed hurriedly by Imperial Legislative Council despite Indian opposition; allowed **2-year detention without trial**. Led to **Jallianwala Bagh Massacre (13 April 1919, Amritsar)** by General Dyer.',
+            '**Khilafat Issue**: Ali brothers (**Muhammad Ali & Shaukat Ali**) teamed with Gandhi at **Calcutta Session (Sept 1920)** and ratified Non-Cooperation at **Nagpur Session (Dec 1920)**.',
+          ],
+        },
+        {
+          heading: '2. Differing Strands within Non-Cooperation (1921–1922)',
+          points: [
+            '**Towns**: Boycott of schools, courts, legislative councils (except Justice Party in Madras), foreign cloth (imports halved ₹102 cr → ₹57 cr). Slowed as Khadi was dearer and Indian institutions took time.',
+            '**Countryside (Awadh)**: **Baba Ramchandra** led peasants against talukdars’ high rents and **begar** (forced unpaid labour); formed **Oudh Kisan Sabha (Oct 1920)** with Nehru.',
+            '**Tribal Revolt (Gudem Hills, AP)**: **Alluri Sitaram Raju** led militant guerrilla struggle against Forest Acts; praised Gandhi & Khadi but rejected non-violence (executed **1924**).',
+            '**Plantation Workers (Assam)**: Under **Inland Emigration Act of 1859**, workers could not leave tea gardens without permission; Swaraj meant free movement home. Gandhi called off NCM in **Feb 1922** after **Chauri Chaura (Gorakhpur)** violence.',
+          ],
+        },
+        {
+          heading: '3. Towards Civil Disobedience (1930–34) & Collective Belonging',
+          points: [
+            '**Swaraj Party**: C.R. Das & Motilal Nehru argued to contest council elections. **Simon Commission (1928)** greeted with *"Go Back Simon"* (no Indian member). **Lahore Congress (Dec 1929)** under Nehru declared **Purna Swaraj** (26 Jan 1930 pledge).',
+            '**Salt March (12 Mar – 6 Apr 1930)**: 240 miles from **Sabarmati Ashram to Dandi** with 78 volunteers; broke salt law, launching **Civil Disobedience Movement (CDM)**—unlike NCM, people were asked not just to refuse cooperation but to **break colonial laws**.',
+            '**Participants & Limits**: Rich peasants (**Patidars** of Gujarat, **Jats** of UP) fought high revenue; business (**FICCI 1927**, Purshottamdas Thakurdas & G.D. Birla) wanted protection from imports; **Dalits** (**Dr B.R. Ambedkar**, Depressed Classes Association 1930, **Poona Pact Sept 1932** reserved seats via general electorate); **Muslim alienation** after NCM-Khilafat decline & separate electorate deadlock (M.A. Jinnah).',
+            '**Collective Belonging**: **Bharat Mata** (Bankim Chandra’s *Vande Mataram* in *Anandamath*; painted by **Abanindranath Tagore** as ascetic), **Swadeshi tricolour** (8 lotuses, crescent) & **Swaraj flag (1921)** (spinning wheel), folklore (**Natesa Sastri’s** *The Folklore of Southern India*), and reinterpretation of ancient history.',
+          ],
+        },
+      ],
+      tables: [
+        {
+          caption: 'Non-Cooperation (NCM) vs Civil Disobedience (CDM)',
+          headers: ['Feature', 'Non-Cooperation (1921–22)', 'Civil Disobedience (1930–34)'],
+          rows: [
+            ['Core Method', 'Refusal to cooperate with British institutions', 'Active refusal + breaking colonial laws (salt, forest)'],
+            ['Trigger', 'Rowlatt Act, Jallianwala Bagh, Khilafat', 'Simon Commission, Purna Swaraj, 11 Demands rejected'],
+            ['Women’s Role', 'Limited urban participation', 'Large-scale picketing, salt-making, jail terms'],
+            ['Muslim Support', 'Strong unity via Khilafat Movement', 'Noticeably lukewarm after separate electorate tensions'],
+          ],
+        },
+      ],
+      memoryHooks: [
+        {
+          label: 'CKA Satyagraha Order',
+          text: 'C-K-A = Champaran (1917, Bihar, Indigo) → Kheda (1917, Gujarat, Crop revenue) → Ahmedabad (1918, Gujarat, Cotton mill workers).',
+        },
+        {
+          label: 'INC Session Clue Trio',
+          text: 'Sept 1920 = Calcutta (Special NCM proposal) · Dec 1920 = Nagpur (NCM adopted) · Dec 1927 = Madras (Simon boycott resolved). Note: Lahore 1929 (Purna Swaraj) is theory-heavy, while Calcutta/Nagpur/Madras are the 3 official map sessions!',
+        },
+      ],
+    },
+    mapWork: {
+      applicable: true,
+      marksNote: '2 Marks in Board Exam — Identification Only (Points A & B marked on India political map).',
+      summary: 'CBSE never names the city directly. It marks Point A and Point B on the outline map and gives a historical event clue.',
+      stateGroups: [
+        {
+          stateOrRegion: 'Indian National Congress Sessions (3 Items)',
+          items: [
+            {
+              name: 'Calcutta (West Bengal)',
+              memoryTrick: 'Sept = School reopens in Calcutta (Sept 1920)',
+              cbseClue: 'INC Session of September 1920 where Gandhi convinced leaders for Non-Cooperation.',
+              mapItemId: 'inc-calcutta',
+            },
+            {
+              name: 'Nagpur (Maharashtra)',
+              memoryTrick: 'Dec = December orange city Nagpur (Dec 1920)',
+              cbseClue: 'INC Session of December 1920 where the Non-Cooperation programme was finally adopted.',
+              mapItemId: 'inc-nagpur',
+            },
+            {
+              name: 'Madras / Chennai (Tamil Nadu)',
+              memoryTrick: '1927 = Madras resolves against Simon Commission',
+              cbseClue: 'INC Session of 1927 (Madras) where the resolution for complete independence / Simon boycott was moved.',
+              mapItemId: 'inc-madras',
+            },
+          ],
+        },
+        {
+          stateOrRegion: 'Bihar & Punjab',
+          items: [
+            {
+              name: 'Champaran (Bihar)',
+              memoryTrick: 'C = Champaran (1917) = Indigo farmers in NW Bihar',
+              cbseClue: 'Place where Gandhiji inspired peasants to struggle against the oppressive indigo plantation system.',
+              mapItemId: 'sat-champaran',
+            },
+            {
+              name: 'Amritsar (Punjab)',
+              memoryTrick: '13 April 1919 Baisakhi Massacre',
+              cbseClue: 'Place associated with the Jallianwala Bagh incident (1919).',
+              mapItemId: 'sat-amritsar',
+            },
+          ],
+        },
+        {
+          stateOrRegion: 'Gujarat (3 Items — Watch Coastal vs Inland!)',
+          items: [
+            {
+              name: 'Kheda (Central-East Gujarat)',
+              memoryTrick: 'Kheda = Kisan crop failure (1917), south of Ahmedabad',
+              cbseClue: 'Place where Gandhiji organised a Satyagraha for peasants affected by crop failure and plague.',
+              mapItemId: 'sat-kheda',
+            },
+            {
+              name: 'Ahmedabad (North-Central Gujarat)',
+              memoryTrick: 'A = Ahmedabad Textile Mill workers (1918)',
+              cbseClue: 'Place where Gandhiji organised a Satyagraha amongst cotton mill workers.',
+              mapItemId: 'sat-ahmedabad',
+            },
+            {
+              name: 'Dandi (South Gujarat Coast)',
+              memoryTrick: 'Coastal Navsari tip = Salt boiled from sea water (1930)',
+              cbseClue: 'Coastal place where Gandhiji violated the Salt Law to launch the Civil Disobedience Movement.',
+              mapItemId: 'sat-dandi',
+            },
+          ],
+        },
+      ],
+      competitiveClues: [
+        {
+          clue: 'Identify the coastal village in Gujarat where 78 trusted volunteers ended their 240-mile march on 6 April 1930.',
+          answer: 'Dandi',
+          explanation: 'Gandhi reached Dandi after 24 days of marching 10 miles a day from Sabarmati Ashram.',
+        },
+        {
+          clue: 'Identify the city where the Special Session of the INC in September 1920 convinced reluctant leaders to link Khilafat with Swaraj.',
+          answer: 'Calcutta',
+          explanation: 'Calcutta hosted the Sept 1920 Special Session before Nagpur ratified NCM in Dec 1920.',
+        },
+      ],
+    },
+    recap30Sec: [
+      'Early Satyagrahas: Champaran (1917 indigo), Kheda (1917 peasants), Ahmedabad (1918 mill workers).',
+      '1919: Rowlatt Act + Jallianwala Bagh (13 April); Sept 1920 Calcutta + Dec 1920 Nagpur launched NCM.',
+      'NCM ended Feb 1922 (Chauri Chaura); Alluri Sitaram Raju led Gudem Hills tribal revolt; Baba Ramchandra led Awadh.',
+      'Dec 1929 Lahore (Purna Swaraj) → 12 Mar–6 Apr 1930 Dandi Salt March → Gandhi-Irwin Pact (1931) → Poona Pact (Sept 1932).',
+      'Bharat Mata painted by Abanindranath Tagore; Bankim Chandra wrote Vande Mataram; Swaraj flag (1921) had spinning wheel.',
+    ],
+    mcqs: [
+      {
+        id: 'ch2-q1',
+        number: 1,
+        type: 'Direct NCERT',
+        question: 'Which pact of September 1932 gave the Depressed Classes reserved seats in provincial and central legislative councils, voted in by the general electorate?',
+        options: ['Gandhi–Irwin Pact', 'Lucknow Pact', 'Poona Pact', 'Lahore Resolution'],
+        correctIndex: 2,
+        explanation: 'The Poona Pact (Sept 1932) between Gandhi and Dr B.R. Ambedkar provided reserved seats via joint/general electorate.',
+      },
+      {
+        id: 'ch2-q2',
+        number: 2,
+        type: 'Direct NCERT',
+        question: 'Who led the peasant movement in Awadh against talukdars and landlords demanding abolition of begar?',
+        options: ['Alluri Sitaram Raju', 'Baba Ramchandra', 'Sardar Vallabhbhai Patel', 'C.R. Das'],
+        correctIndex: 1,
+        explanation: 'Baba Ramchandra, a sanyasi who had earlier been to Fiji as an indentured labourer, led the Awadh peasant movement.',
+      },
+      {
+        id: 'ch2-q3',
+        number: 3,
+        type: 'Assertion-Reason',
+        question: 'Read Assertion (A) and Reason (R) carefully and choose the correct option.',
+        assertion: 'The Non-Cooperation Movement in cities gradually slowed down for a variety of reasons.',
+        reason: 'Khadi cloth was often more expensive than mass-produced mill cloth, and alternative Indian institutions were slow to come up.',
+        options: [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is not the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.',
+        ],
+        correctIndex: 0,
+        explanation: 'Poor people could not afford costly Khadi for long, and students/lawyers returned to British schools/courts due to lack of Indian alternatives.',
+      },
+      {
+        id: 'ch2-q4',
+        number: 4,
+        type: 'Statement / Match',
+        question: 'Which of the following pairs is INCORRECTLY matched?',
+        options: [
+          'Inland Emigration Act of 1859 — Assam tea plantation workers',
+          'Chauri Chaura incident — Withdrawal of Non-Cooperation Movement',
+          'Natesa Sastri — The Folklore of Southern India',
+          'Abanindranath Tagore — Wrote Anandamath and Vande Mataram',
+        ],
+        correctIndex: 3,
+        explanation: 'Bankim Chandra Chattopadhyay wrote Anandamath and Vande Mataram; Abanindranath Tagore painted the famous image of Bharat Mata.',
+      },
+      {
+        id: 'ch2-q5',
+        number: 5,
+        type: 'Map / Source Clue',
+        question: 'A point "A" is marked on the Gujarat coast south of Surat where Gandhiji manufactured salt by boiling seawater on 6 April 1930. Identify "A".',
+        options: ['Kheda', 'Sabarmati', 'Dandi', 'Bardoli'],
+        correctIndex: 2,
+        explanation: 'Dandi on the southern Gujarat coast was the destination of the 240-mile Salt March.',
+      },
+    ],
+  },
+  {
+    id: 'ch-3',
+    number: 3,
+    title: 'The Making of a Global World',
+    subject: 'History',
+    bookName: 'India and the Contemporary World – II',
+    ncertChapterRef: 'NCERT Code 1066 · Ch. 3',
+    examStatus: 'Board Exam: Subtopics 1–1.3 Only (Rest IDP)',
+    isBoardEvaluated: true,
+    bigPicture:
+      'For the 2027 CBSE Board Exam, focus strictly on Subtopics 1 to 1.3 ("The Pre-modern World"). Long before modern globalisation, human societies were linked across continents by pilgrims, cowrie shells, Silk Routes, travelling crops like potatoes and chillies, and European conquest powered not by guns alone, but by smallpox germs.',
+    masterNotes: {
+      sections: [
+        {
+          heading: '1. Globalisation’s Ancient Roots (Subtopic 1)',
+          points: [
+            '**Diverse Travellers**: From ancient times, travellers, traders, priests, and pilgrims walked vast distances for knowledge, opportunity, spiritual fulfilment, or to escape persecution.',
+            '**What Moved**: Goods, money, values, skills, ideas, inventions, and even **germs and diseases**.',
+            '**3000 BCE Link**: An active coastal trade linked the **Indus Valley civilisations** with present-day West Asia; **cowries** (Hindi *cowdi*, seashells from the Maldives) circulated as currency from the Maldives to China and East Africa for over a millennium.',
+            '**Disease Spread**: Long-distance spread of disease-carrying germs is traceable as far back as the **7th century**, becoming unmistakable by the **13th century**.',
+          ],
+        },
+        {
+          heading: '2. Silk Routes Link the World (Subtopic 1.1)',
+          points: [
+            '**What were Silk Routes?**: Vibrant **pre-modern trade and cultural links** connecting vast regions of Asia with Europe and northern Africa, existing since before the Christian Era until the **15th century**.',
+            '**Two-Way Trade**: **Chinese silk** cargoes moved westwards alongside **Chinese pottery**, and **textiles and spices from India and Southeast Asia**; in return, **precious metals (gold and silver)** flowed from Europe to Asia.',
+            '**Cultural Highways**: Christian missionaries, Muslim preachers, and **Buddhism** (emerging from eastern India) spread along intersecting Silk Routes across Asia.',
+          ],
+        },
+        {
+          heading: '3. Food Travels: Spaghetti and Potato (Subtopic 1.2)',
+          points: [
+            '**Spaghetti / Noodles**: Traders and travellers introduced crops to new lands. Noodles travelled west from **China** to become **spaghetti** (or Arab traders took **pasta** to 5th-century Sicily).',
+            '**American Origins (~500 years ago)**: Foods like **potatoes, soya, groundnuts, maize, tomatoes, chillies, and sweet potatoes** were unknown to our ancestors in Asia and Europe until **Christopher Columbus** accidentally discovered the Americas.',
+            '**Life-and-Death Impact of Potato**: Introducing the humble **potato** drastically improved nutrition and lifespan for Europe’s poor—yet over-dependence caused the **Great Irish Potato Famine (1845–1849)** when disease destroyed the crop, starving ~1,000,000 people and forcing 2 million to emigrate.',
+          ],
+        },
+        {
+          heading: '4. Conquest, Disease and Trade (Subtopic 1.3)',
+          points: [
+            '**16th-Century Sea Shift**: European sailors found sea routes to Asia and crossed the western ocean to America, shrinking the pre-modern world.',
+            '**Indian Ocean Trade**: Before Europe arrived, the Indian Ocean bustled with goods, people, knowledge, and customs—with the **Indian subcontinent as a central hub**. European entry redirected these flows towards Europe.',
+            '**Silver & El Dorado**: Precious metals, especially **silver from mines in Peru and Mexico**, enhanced Europe’s wealth and financed its trade with Asia. Legends of **El Dorado** (the fabled city of gold) sparked expeditions.',
+            '**Biological Warfare (Smallpox)**: Spanish/Portuguese conquest of America by the mid-16th century was NOT just superior firepower—**smallpox germs** carried by conquerors devastated indigenous Americans who lacked immunity after millions of years of isolation, clearing the path for European domination.',
+            '**China & India Retreat**: Until the 18th century, **China and India** were among the world’s richest countries and pre-eminent in Asian trade; from the 15th century China restricted overseas contacts, letting **Europe emerge as the centre of world trade**.',
+          ],
+        },
+      ],
+      tables: [
+        {
+          caption: '2026–27 CBSE Evaluation Boundary for Chapter 3',
+          headers: ['NCERT Subtopic', '2027 CBSE Status', 'Key Focus'],
+          rows: [
+            ['1 to 1.3: Pre-modern World, Silk Routes, Food, Conquest & Disease', 'Board Exam Evaluated', 'Cowries, Silk Routes, American crops, Irish famine, Smallpox, Peru/Mexico silver'],
+            ['2 to 4: 19th Century, Inter-war Economy, Bretton Woods', 'Interdisciplinary Project (IDP) Only', 'Not tested in the 80-mark Board theory paper'],
+          ],
+        },
+      ],
+      memoryHooks: [
+        {
+          label: 'The 7 American Foods',
+          text: 'Remember "My Sweet Tomato Soup Got Chilli Potatoes" = Maize, Sweet potatoes, Tomatoes, Soya, Groundnuts, Chillies, Potatoes — all came from the Americas after Columbus!',
+        },
+      ],
+    },
+    mapWork: {
+      applicable: false,
+      marksNote: '0 Marks on India Outline Map.',
+      summary: 'No CBSE map pointing items in Chapter 3; expect source-based or assertion-reason questions on Silk Routes, potato famine, and smallpox.',
+      stateGroups: [],
+    },
+    recap30Sec: [
+      'Syllabus scope: Strictly Subtopics 1 to 1.3 for 2027 Board Exam (Subtopics 2–4 are IDP only).',
+      '3000 BCE coastal trade + Maldives cowries; Silk Routes carried Chinese silk/pottery & Indian spices west, European gold/silver east.',
+      'Buddhism, Christian missionaries, and Muslim preachers travelled via Silk Routes.',
+      'Columbus’s discovery brought potatoes, maize, chillies, tomatoes; Irish Potato Famine (1845–49) killed ~1 million.',
+      'Peru & Mexico silver financed Asian trade; smallpox germs—not just guns—decimated indigenous Americans.',
+    ],
+    mcqs: [
+      {
+        id: 'ch3-q1',
+        number: 1,
+        type: 'Direct NCERT',
+        question: 'Which seashell from the Maldives was used as a form of currency for more than a millennium across China and East Africa?',
+        options: ['Conch', 'Cowrie (cowdi)', 'Oyster pearl', 'Nautilus'],
+        correctIndex: 1,
+        explanation: 'Cowries (cowdi) from the Maldives found their way to China and East Africa as currency for over a millennium.',
+      },
+      {
+        id: 'ch3-q2',
+        number: 2,
+        type: 'Direct NCERT',
+        question: 'Which crop’s blight in the mid-1840s caused around 1,000,000 deaths in Ireland?',
+        options: ['Maize', 'Wheat', 'Potato', 'Soya'],
+        correctIndex: 2,
+        explanation: 'Ireland’s poorest peasants depended so heavily on potatoes that the 1845–49 crop failure caused widespread starvation.',
+      },
+      {
+        id: 'ch3-q3',
+        number: 3,
+        type: 'Assertion-Reason',
+        question: 'Read Assertion (A) and Reason (R) carefully and choose the correct option.',
+        assertion: 'The Portuguese and Spanish conquest of America by the mid-sixteenth century was not merely the result of conventional military firepower.',
+        reason: 'Indigenous Americans had no immunity against smallpox germs carried by European conquerors due to their long isolation.',
+        options: [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is not the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.',
+        ],
+        correctIndex: 0,
+        explanation: 'Smallpox proved to be Europe’s deadliest weapon, spreading ahead of soldiers and wiping out entire communities.',
+      },
+      {
+        id: 'ch3-q4',
+        number: 4,
+        type: 'Statement / Match',
+        question: 'Which set of crops were ALL introduced to Europe and Asia only after Christopher Columbus reached the Americas?',
+        options: [
+          'Wheat, Rice, Barley, Oats',
+          'Potatoes, Tomatoes, Chillies, Maize',
+          'Tea, Coffee, Sugarcane, Indigo',
+          'Black pepper, Cardamom, Cinnamon, Cloves',
+        ],
+        correctIndex: 1,
+        explanation: 'Potatoes, soya, groundnuts, maize, tomatoes, chillies, and sweet potatoes originated with the American Indians.',
+      },
+      {
+        id: 'ch3-q5',
+        number: 5,
+        type: 'Map / Source Clue',
+        question: 'In pre-modern trade networks, which two regions’ silver mines enhanced Europe’s wealth and financed its trade with Asia?',
+        options: [
+          'Egypt and Nubia',
+          'Peru and Mexico',
+          'Spain and Portugal',
+          'China and Japan',
+        ],
+        correctIndex: 1,
+        explanation: 'Precious metals—particularly silver from mines in present-day Peru and Mexico—financed European trade with Asia.',
+      },
+    ],
+  },
+  {
+    id: 'ch-4',
+    number: 4,
+    title: 'The Age of Industrialisation',
+    subject: 'History',
+    bookName: 'India and the Contemporary World – II',
+    ncertChapterRef: 'NCERT Code 1066 · Ch. 4',
+    examStatus: 'Periodic / Internal Assessment Focus',
+    isBoardEvaluated: false,
+    bigPicture:
+      'Assessed in Periodic Tests / Internal Assessment (not in the 80-mark Board paper). Industrialisation began before factories ("proto-industrialisation" in the countryside), relied heavily on abundant human labour rather than instant mechanisation, and reshaped Indian weavers through East India Company gomasthas, Manchester imports, and early Indian mills.',
+    masterNotes: {
+      sections: [
+        {
+          heading: '1. Before the Industrial Revolution (Proto-Industrialisation)',
+          points: [
+            '**Proto-industrialisation**: Large-scale production for an international market **not based on factories** (17th–18th centuries). Merchants moved to the countryside because urban **guilds** held monopoly rights.',
+            '**Symbiosis**: Poor peasants with shrinking common lands supplemented income by spinning/weaving at home; London became the finishing centre.',
+            '**Pace of Change**: Cotton & metals led, yet by 1840s **less than 20%** of Britain’s total workforce was in technologically advanced industrial sectors; **Spinning Jenny (James Hargreaves, 1764)** sparked fear among hand-spinners.',
+            '**Hand Labour vs Steam Power**: Victorian Britain had **abundant cheap human labour** (seasonal demand, intricate designs like 500 varieties of hammers/45 kinds of axes), so industrialists hesitated to invest in expensive machines.',
+          ],
+        },
+        {
+          heading: '2. Industrialisation in the Colonies (India)',
+          points: [
+            '**Age of Indian Textiles**: Fine cotton from India dominated global markets via **Surat, Masulipatnam, and Hooghly**, financed by Armenian/Persian merchants and Indian bankers.',
+            '**EIC Monopoly & Gomasthas**: After gaining political power (1760s), the East India Company appointed paid supervisors called **gomasthas** to supervise weavers, collect supplies, and enforce **advances**—ending weavers’ bargaining power and sparking clashes.',
+            '**Manchester Comes to India**: By 1850s, British cotton imports surged (31% of India’s imports by 1850, >50% by 1870s); **US Civil War (1861)** cut Britain’s raw cotton supply, causing Indian raw cotton prices to skyrocket and starving Indian weavers of raw material.',
+          ],
+        },
+        {
+          heading: '3. Factories Come Up & Market for Goods',
+          points: [
+            '**Early Indian Entrepreneurs**: **Dwarkanath Tagore** (Bengal), **Dinshaw Petit & Jamsetjee Nusserwanjee Tata** (Bombay), **Seth Hukumchand** (first Indian jute mill in Calcutta, 1917), and **G.D. Birla** built wealth via China opium/tea trade before setting up mills.',
+            '**First Mills**: First cotton mill in **Bombay (1854)**; first jute mill in **Bengal (1855)**; Elgin Mill in **Kanpur (1860s)**.',
+            '**Jobbers & Swadeshi**: Mill owners hired **jobbers** (trusted old workers) to recruit village labour. **WWI** created a boom as British mills made army goods and Indian mills supplied jute bags, uniforms, and boots.',
+            '**Advertising**: Manchester labels used *"Made in Manchester"*, Indian gods/goddesses (Lakshmi, Saraswati), kings/nawabs, and **calendars** to create familiarity and Swadeshi appeal.',
+          ],
+        },
+      ],
+      tables: [
+        {
+          caption: 'Key Terms & First Milestones',
+          headers: ['Term / Milestone', 'Meaning / Year & Location'],
+          rows: [
+            ['Proto-industrialisation', 'Rural household production for international markets before factories'],
+            ['Spinning Jenny (1764)', 'James Hargreaves’ multi-spindle machine that sped up spinning'],
+            ['Gomastha', 'Paid East India Company servant supervising weavers and cloth quality'],
+            ['Jobber', 'Trusted senior worker recruiting and controlling factory labour'],
+            ['First Cotton & Jute Mills', 'Bombay Cotton Mill (1854) · Rishra/Bengal Jute Mill (1855)'],
+          ],
+        },
+      ],
+      memoryHooks: [
+        {
+          label: 'Dawn of the Century',
+          text: 'E.T. Paull’s 1900 music book cover depicted the "Angel of Progress" perched on a winged wheel of time with railways, cameras, and factories—symbolising industrial modernity.',
+        },
+      ],
+    },
+    mapWork: {
+      applicable: false,
+      marksNote: '0 Marks in Board Map Work (Periodic Assessment chapter).',
+      summary: 'Note key historic ports (Surat, Hooghly, Masulipatnam) and early mill hubs (Bombay, Calcutta, Kanpur) for internal tests.',
+      stateGroups: [],
+    },
+    recap30Sec: [
+      'Proto-industrialisation = rural artisan network before factories because urban guilds blocked merchants.',
+      'Victorian Britain preferred cheap human labour for seasonal and bespoke luxury goods over costly machines.',
+      'EIC gomasthas tied Indian weavers to advances; Manchester imports + US Civil War cotton famine ruined Indian weavers.',
+      'Early pioneers: Dwarkanath Tagore, J.N. Tata, Dinshaw Petit, Seth Hukumchand (1917 Calcutta jute mill).',
+      'Advertisements used Indian deities and calendars to build consumer trust and nationalist Swadeshi appeal.',
+    ],
+    mcqs: [
+      {
+        id: 'ch4-q1',
+        number: 1,
+        type: 'Direct NCERT',
+        question: 'Who was a "gomastha" appointed by the East India Company in 18th-century India?',
+        options: [
+          'A rural moneylender financing European shipping companies',
+          'A paid servant appointed to supervise weavers, collect supplies, and examine cloth quality',
+          'A senior factory worker who recruited village migrants for Bombay mills',
+          'A French trading agent operating in Surat',
+        ],
+        correctIndex: 1,
+        explanation: 'The EIC appointed paid servants called gomasthas to eliminate competition and control weavers directly.',
+      },
+      {
+        id: 'ch4-q2',
+        number: 2,
+        type: 'Direct NCERT',
+        question: 'Who set up the first Indian jute mill in Calcutta in 1917?',
+        options: ['Dwarkanath Tagore', 'Dinshaw Petit', 'Seth Hukumchand', 'Jamsetjee Tata'],
+        correctIndex: 2,
+        explanation: 'Seth Hukumchand, a Marwari businessman, set up the first Indian jute mill in Calcutta in 1917.',
+      },
+      {
+        id: 'ch4-q3',
+        number: 3,
+        type: 'Assertion-Reason',
+        question: 'Read Assertion (A) and Reason (R) carefully and choose the correct option.',
+        assertion: 'In Victorian Britain, many industrialists preferred hand labour over expensive machines.',
+        reason: 'Labour was abundant and cheap, and many industries had seasonal demand or required intricate hand-made designs.',
+        options: [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is not the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.',
+        ],
+        correctIndex: 0,
+        explanation: 'Cheap seasonal labour and upper-class preference for handmade variety slowed full mechanisation.',
+      },
+      {
+        id: 'ch4-q4',
+        number: 4,
+        type: 'Statement / Match',
+        question: 'Why did raw cotton prices shoot up sharply in India during the 1860s, hurting local weavers?',
+        options: [
+          'The East India Company banned cotton cultivation in Bengal',
+          'The American Civil War cut off US cotton supplies to Britain, boosting raw cotton exports from India',
+          'Spinning Jenny machines replaced all raw cotton with synthetic fibres',
+          'Severe floods destroyed all cotton fields in Gujarat and Maharashtra',
+        ],
+        correctIndex: 1,
+        explanation: 'When the US Civil War (1861) halted American cotton exports, Britain turned to India, driving raw cotton prices out of weavers’ reach.',
+      },
+      {
+        id: 'ch4-q5',
+        number: 5,
+        type: 'Map / Source Clue',
+        question: 'In 1900, E.T. Paull’s music book cover "Dawn of the Century" symbolised the coming of a new industrial era through which visual figure?',
+        options: [
+          'Bharat Mata holding a spinning wheel',
+          'An angel of progress perched on a wheel with wings',
+          'Germania holding a broken chain',
+          'A steam engine pulling a royal carriage',
+        ],
+        correctIndex: 1,
+        explanation: 'The cover shows a goddess-like angel of progress standing on a winged wheel symbolising time, surrounded by railway, camera, machines, and factory.',
+      },
+    ],
+  },
+  {
+    id: 'ch-5',
+    number: 5,
+    title: 'Print Culture and the Modern World',
+    subject: 'History',
+    bookName: 'India and the Contemporary World – II',
+    ncertChapterRef: 'NCERT Code 1066 · Ch. 5',
+    examStatus: 'Board Exam (Full Chapter)',
+    isBoardEvaluated: true,
+    bigPicture:
+      'Print originated in East Asia via woodblocks, transformed Europe through Gutenberg’s movable metal press (1448), fuelled the Protestant Reformation and French Revolution, and arrived in Goa (1556) to ignite Indian religious debates, women’s voices, anti-caste struggles, and nationalist resistance despite colonial censorship.',
+    masterNotes: {
+      sections: [
+        {
+          heading: '1. East Asia & Gutenberg’s Print Revolution (594 CE – 1517)',
+          points: [
+            '**China, Japan & Korea**: Earliest print in **China (594 CE)** using **woodblocks** rubbed on paper (folded & stitched **accordion book**); imperial civil service exam textbooks drove output. **Diamond Sutra (868 CE)** = oldest Japanese printed book; **Ukiyo** ("pictures of the floating world") by **Kitagawa Utamaro**. **Marco Polo (1295)** brought woodblock printing back to Italy.',
+            '**Johann Gutenberg (Strasbourg/Mainz, ~1448)**: Adapted **olive press** and goldsmith moulds to create movable metal type; first book printed was the **Bible (~180 copies in 3 years)**.',
+            '**Print Revolution**: Shifted society from a **hearing public to a reading public**. **Martin Luther (1517)** posted **Ninety-Five Theses**; 5,000 copies sold in weeks—Luther called printing *"the ultimate gift of God and the greatest one"*. Fear of heresy made the Roman Catholic Church keep an **Index of Prohibited Books (1558)** (e.g., miller **Menocchio** executed).',
+          ],
+        },
+        {
+          heading: '2. Reading Mania, Enlightenment & 19th-Century Europe',
+          points: [
+            '**Reading Mania**: Cheap **chapbooks** (sold by chapmen in England for a penny) and **Bibliothèque Bleue** (low-priced blue-covered books in France).',
+            '**Print & French Revolution**: Ideas of **Voltaire & Rousseau** popularised questioning; **Louise-Sebastien Mercier** declared *"Tremble, therefore, tyrants of the world!"* Print created dialogue and mocked royal morality via cartoons.',
+            '**19th-Century Readers**: Compulsory primary education boosted **children’s press** (**Grimm Brothers**, 1812 folk tales in Germany); **women** readers & writers (**Jane Austen, Brontë sisters, George Eliot**); **Richard M. Hoe** (power-driven cylindrical press: 8,000 sheets/hr) and offset press.',
+          ],
+        },
+        {
+          heading: '3. Print in India: Reform, Caste, Women & Censorship',
+          points: [
+            '**Arrival**: Portuguese missionaries brought the first press to **Goa (mid-16th century)** (Konkani/Kanara/Tamil/Malayalam). **James Augustus Hickey** started the **Bengal Gazette (1780)** (independent weekly; later persecuted by Warren Hastings). **Gangadhar Bhattacharya** brought out the first Indian newspaper (Bengal Gazette).',
+            '**Religious Debates**: **Rammohun Roy** (*Sambad Kaumudi*, 1821) vs Hindu orthodoxy (*Samachar Chandrika*); **Deoband Seminary (1867)** issued thousands of fatwas; **Naval Kishore Press** (Lucknow) & **Shri Venkateshwar Press** (Bombay) printed cheap vernacular religious texts.',
+            '**Women & Caste**: **Rashsundari Debi** wrote *Amar Jiban* (1876, first full-length autobiography in Bengali); **Tarabai Shinde** (*Stripurushtulna*) & **Pandita Ramabai** exposed upper-caste widows’ misery; **Jyotiba Phule** wrote **Gulamgiri (1871)**; **B.R. Ambedkar** & **E.V. Ramaswamy Naicker (Periyar)** wrote powerfully against caste; **Kashibaba** (Kanpur millworker) wrote *Chhote Aur Bade Ka Sawal* (1938).',
+            '**Censorship**: After 1857 Revolt, the colonial state passed the **Vernacular Press Act (1878)** (modelled on Irish Press Laws) enabling seizure of seditious vernacular presses; **Bal Gangadhar Tilak’s Kesari** (1907 imprisonment) sparked nationwide protests.',
+          ],
+        },
+      ],
+      tables: [
+        {
+          caption: 'Landmark Books, Authors & Newspapers (High-Yield Board Table)',
+          headers: ['Title / Press', 'Author / Founder', 'Significance'],
+          rows: [
+            ['Diamond Sutra (868 CE)', 'Japanese Buddhist print', 'Oldest Japanese printed book (6 sheets of text + woodcut)'],
+            ['Ninety-Five Theses (1517)', 'Martin Luther', 'Sparked Protestant Reformation against Catholic Church'],
+            ['Bengal Gazette (1780)', 'James Augustus Hickey', 'First English weekly in India ("open to all, influenced by none")'],
+            ['Sambad Kaumudi (1821)', 'Rammohun Roy', 'Promoted social & religious reform against orthodoxy'],
+            ['Amar Jiban (1876)', 'Rashsundari Debi', 'First full-length autobiography published in Bengali'],
+            ['Gulamgiri (1871)', 'Jyotiba Phule', 'Critique of caste injustices dedicated to anti-slavery fighters'],
+            ['Kesari', 'Bal Gangadhar Tilak', 'Nationalist Marathi newspaper; led to his 1908 deportation'],
+          ],
+        },
+      ],
+      memoryHooks: [
+        {
+          label: 'Vernacular Press Act 1878',
+          text: 'Modelled on Irish Press Laws — gave the British government extensive rights to censor reports and editorials in the vernacular (local-language) press and confiscate printing machinery if warnings were ignored.',
+        },
+      ],
+    },
+    mapWork: {
+      applicable: false,
+      marksNote: '0 Marks on India Outline Map.',
+      summary: 'No map pointing items; expect picture-based questions (e.g., Raja Ravi Varma prints, Gutenberg press, or 19th-century caricatures).',
+      stateGroups: [],
+    },
+    recap30Sec: [
+      'Woodblock print began in China (594 CE); Marco Polo brought it to Italy (1295); Gutenberg invented movable metal press (~1448).',
+      'Martin Luther’s 95 Theses (1517) sparked Reformation; Catholic Church created Index of Prohibited Books (1558).',
+      'Mercier hailed print as the engine of progress; cheap chapbooks & Bibliothèque Bleue expanded reading mania.',
+      'Portuguese brought press to Goa (1556); Hickey started Bengal Gazette (1780); Rammohun Roy published Sambad Kaumudi (1821).',
+      'Rashsundari Debi (Amar Jiban), Jyotiba Phule (Gulamgiri), Kashibaba (Kanpur), and Vernacular Press Act (1878) are top Board favourites.',
+    ],
+    mcqs: [
+      {
+        id: 'ch5-q1',
+        number: 1,
+        type: 'Direct NCERT',
+        question: 'Who wrote "Amar Jiban" (1876), the first full-length autobiography published in the Bengali language?',
+        options: ['Kailashbashini Debi', 'Rashsundari Debi', 'Tarabai Shinde', 'Rokeya Hossein'],
+        correctIndex: 1,
+        explanation: 'Rashsundari Debi, a young married girl in an orthodox household, learnt to read in secret and published Amar Jiban in 1876.',
+      },
+      {
+        id: 'ch5-q2',
+        number: 2,
+        type: 'Direct NCERT',
+        question: 'The Vernacular Press Act of 1878 was modelled on which country’s press laws?',
+        options: ['French Press Laws', 'Irish Press Laws', 'German Press Laws', 'American Press Laws'],
+        correctIndex: 1,
+        explanation: 'Passed in 1878, the Vernacular Press Act was modelled on the Irish Press Laws to suppress nationalist vernacular newspapers.',
+      },
+      {
+        id: 'ch5-q3',
+        number: 3,
+        type: 'Assertion-Reason',
+        question: 'Read Assertion (A) and Reason (R) carefully and choose the correct option.',
+        assertion: 'The Roman Catholic Church began to maintain an Index of Prohibited Books from 1558.',
+        reason: 'It feared that rebellious and irreligious printed thoughts would spread and destroy the authority of valuable literature.',
+        options: [
+          'Both A and R are true, and R is the correct explanation of A.',
+          'Both A and R are true, but R is not the correct explanation of A.',
+          'A is true, but R is false.',
+          'A is false, but R is true.',
+        ],
+        correctIndex: 0,
+        explanation: 'Troubled by heretical interpretations like Menocchio’s, the Church imposed severe controls and compiled the Index of Prohibited Books in 1558.',
+      },
+      {
+        id: 'ch5-q4',
+        number: 4,
+        type: 'Statement / Match',
+        question: 'Match the following: (a) Jyotiba Phule, (b) Kashibaba, (c) Martin Luther, (d) Kitagawa Utamaro',
+        options: [
+          'a–Gulamgiri, b–Chhote Aur Bade Ka Sawal, c–Ninety-Five Theses, d–Ukiyo',
+          'a–Ukiyo, b–Gulamgiri, c–Ninety-Five Theses, d–Chhote Aur Bade Ka Sawal',
+          'a–Gulamgiri, b–Sambad Kaumudi, c–Diamond Sutra, d–Ukiyo',
+          'a–Stripurushtulna, b–Chhote Aur Bade Ka Sawal, c–Ninety-Five Theses, d–Bibliothèque Bleue',
+        ],
+        correctIndex: 0,
+        explanation: 'Phule wrote Gulamgiri (1871), Kashibaba wrote Chhote Aur Bade Ka Sawal (1938), Luther wrote 95 Theses (1517), and Utamaro pioneered Ukiyo.',
+      },
+      {
+        id: 'ch5-q5',
+        number: 5,
+        type: 'Map / Source Clue',
+        question: 'Identify the 18th-century French novelist who declared: "The printing press is the most powerful engine of progress and public opinion is the force that will sweep despotism away."',
+        options: ['Jean-Jacques Rousseau', 'Voltaire', 'Louise-Sebastien Mercier', 'Denis Diderot'],
+        correctIndex: 2,
+        explanation: 'Louise-Sebastien Mercier famously proclaimed: "Tremble, therefore, tyrants of the world! Tremble before the virtual writer!"',
+      },
+    ],
+  },
+];
