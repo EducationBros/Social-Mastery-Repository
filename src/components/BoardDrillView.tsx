@@ -22,8 +22,16 @@ import {
 } from '../data/mockExam2027';
 import { IndiaMapItem, McqType, SubjectName } from '../types/syllabus';
 import { IndiaMapSvg } from './IndiaMapSvg';
+import { IntelligenceHubPanel } from './IntelligenceHubPanel';
+import { PastPapersPanel } from './PastPapersPanel';
+import { RepeatedPyqsPanel } from './RepeatedPyqsPanel';
 
-type DrillMode = 'mock-2027' | 'mcq-bank';
+export type DrillMode =
+  | 'mock-2027'
+  | 'past-10y'
+  | 'repeated-pyqs'
+  | 'intelligence-hub'
+  | 'mcq-bank';
 type SectionTab = 'all' | 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
 type FilterMode = 'all' | SubjectName;
 type QuestionTypeFilter = 'all' | McqType;
@@ -336,35 +344,38 @@ export const BoardDrillView: React.FC<BoardDrillViewProps> = ({
             CBSE Class 10 Social Science (Code 087) · 2027 Examination Pattern
           </p>
           <h1 className="text-3xl sm:text-4xl font-semibold text-[#171513] mt-1">
-            {mode === 'mock-2027'
-              ? '2027 Full 80-Mark Board Mock Paper (Sections A–F)'
-              : 'Full 22-Chapter Board MCQ Bank (110 Questions)'}
+            {mode === 'mock-2027' && '2027 Full 80-Mark Board Mock Paper (Sections A–F)'}
+            {mode === 'past-10y' && 'CBSE Previous 10+ Years Board Papers (2016–2026)'}
+            {mode === 'repeated-pyqs' && 'Most Repeated CBSE Questions Vault (2016–2026)'}
+            {mode === 'intelligence-hub' &&
+              '10-Year Examination Intelligence, 3 Sample Papers & 7 PDFs'}
+            {mode === 'mcq-bank' && 'Full 22-Chapter Board MCQ Bank (110 Questions)'}
           </h1>
         </div>
 
-        <div className="flex items-center gap-1 p-1 bg-[#EFEAE0] rounded-lg self-start">
-          <button
-            type="button"
-            onClick={() => setMode('mock-2027')}
-            className={`px-3.5 py-2 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              mode === 'mock-2027'
-                ? 'bg-white text-[#171513] shadow-xs'
-                : 'text-stone-600 hover:text-[#171513]'
-            }`}
-          >
-            80-Mark Mock Paper (Sec A–F)
-          </button>
-          <button
-            type="button"
-            onClick={() => setMode('mcq-bank')}
-            className={`px-3.5 py-2 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
-              mode === 'mcq-bank'
-                ? 'bg-white text-[#171513] shadow-xs'
-                : 'text-stone-600 hover:text-[#171513]'
-            }`}
-          >
-            Chapter-Wise MCQ Bank (110)
-          </button>
+        <div className="flex flex-wrap items-center gap-1 p-1 bg-[#EFEAE0] rounded-lg self-start">
+          {(
+            [
+              ['intelligence-hub', '2027 Report, 3 Sample Papers & PDFs'],
+              ['past-10y', '10-Year Papers (2016–2026)'],
+              ['repeated-pyqs', 'Most Repeated PYQs (32)'],
+              ['mock-2027', '80M Mock (Sec A–F)'],
+              ['mcq-bank', 'MCQ Bank (110)'],
+            ] as [DrillMode, string][]
+          ).map(([tabId, label]) => (
+            <button
+              key={tabId}
+              type="button"
+              onClick={() => setMode(tabId)}
+              className={`px-3 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
+                mode === tabId
+                  ? 'bg-white text-[#171513] shadow-xs'
+                  : 'text-stone-600 hover:text-[#171513]'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
         </div>
       </div>
 
@@ -986,6 +997,10 @@ export const BoardDrillView: React.FC<BoardDrillViewProps> = ({
           </div>
         </div>
       )}
+
+      {mode === 'past-10y' && <PastPapersPanel />}
+      {mode === 'repeated-pyqs' && <RepeatedPyqsPanel />}
+      {mode === 'intelligence-hub' && <IntelligenceHubPanel />}
     </section>
   );
 };

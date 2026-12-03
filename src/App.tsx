@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ALL_CHAPTERS, getChapterById } from './data/allChapters';
-import { BoardDrillView } from './components/BoardDrillView';
+import { BoardDrillView, DrillMode } from './components/BoardDrillView';
 import { ChapterSheet } from './components/ChapterSheet';
 import { ChapterSidebar } from './components/ChapterSidebar';
 import { AppTab, Header } from './components/Header';
@@ -17,6 +17,7 @@ export function App() {
   const [selectedChapterId, setSelectedChapterId] = useState<string>('ch-1');
   const [mapChapterFilter, setMapChapterFilter] = useState<number | null>(null);
   const [mapItemId, setMapItemId] = useState<string | null>(null);
+  const [drillInitialMode, setDrillInitialMode] = useState<DrillMode>('intelligence-hub');
   const [drillResetTick, setDrillResetTick] = useState(0);
   const [revisedIds, setRevisedIds] = useState<string[]>(() => {
     try {
@@ -96,6 +97,7 @@ export function App() {
           setActiveTab(tab);
         }}
         onStartQuickDrill={() => {
+          setDrillInitialMode('mock-2027');
           setDrillResetTick((t) => t + 1);
           setActiveTab('board-drill');
           window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -178,7 +180,7 @@ export function App() {
         )}
 
         {activeTab === 'board-drill' && (
-          <BoardDrillView key={`mock-${drillResetTick}`} initialMode="mock-2027" />
+          <BoardDrillView key={`${drillInitialMode}-${drillResetTick}`} initialMode={drillInitialMode} />
         )}
 
         {activeTab === 'ncert-guide' && (
@@ -193,6 +195,30 @@ export function App() {
           </p>
           <div className="flex flex-wrap items-center gap-5">
             <PWAInstallButton variant="subtle" />
+            <button
+              type="button"
+              onClick={() => {
+                setDrillInitialMode('intelligence-hub');
+                setDrillResetTick((t) => t + 1);
+                setActiveTab('board-drill');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="hover:text-[#171513] cursor-pointer"
+            >
+              10-Year Report &amp; 7 PDFs
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setDrillInitialMode('past-10y');
+                setDrillResetTick((t) => t + 1);
+                setActiveTab('board-drill');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className="hover:text-[#171513] cursor-pointer"
+            >
+              10-Year Papers (2016–2026)
+            </button>
             <button
               type="button"
               onClick={() => setActiveTab('map-lab')}
