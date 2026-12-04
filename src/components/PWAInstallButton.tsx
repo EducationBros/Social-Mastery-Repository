@@ -29,10 +29,10 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
 
   const buttonClass =
     variant === 'sidebar'
-      ? 'w-full inline-flex items-center justify-center gap-2 px-3 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer'
+      ? 'w-full inline-flex items-center justify-center gap-2 px-3 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] dark:bg-sky-600 dark:hover:bg-sky-500 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer'
       : variant === 'subtle'
-      ? 'inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] hover:text-[#172554] hover:underline whitespace-nowrap shrink-0 cursor-pointer'
-      : 'inline-flex items-center gap-2 px-3.5 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer';
+      ? 'inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] dark:text-sky-400 hover:text-[#172554] dark:hover:text-sky-300 hover:underline whitespace-nowrap shrink-0 cursor-pointer'
+      : 'inline-flex items-center gap-2 px-3.5 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] dark:bg-sky-600 dark:hover:bg-sky-500 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer';
 
   const label = isInstallable
     ? 'Install Offline App'
@@ -58,10 +58,10 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
           aria-modal="true"
           aria-labelledby="pwa-install-title"
         >
-          <div className="w-full max-w-md rounded-xl bg-[#FBF9F5] border border-[#E5E0D5] p-6 shadow-xl space-y-4 text-[#171513]">
-            <div className="flex items-start justify-between gap-3 border-b border-[#E5E0D5] pb-3">
+          <div className="w-full max-w-md rounded-xl bg-[#FBF9F5] dark:bg-zinc-900 border border-[#E5E0D5] dark:border-zinc-700 p-6 shadow-xl space-y-4 text-[#171513] dark:text-zinc-100">
+            <div className="flex items-start justify-between gap-3 border-b border-[#E5E0D5] dark:border-zinc-700 pb-3">
               <div>
-                <p className="text-xs font-medium text-stone-500">
+                <p className="text-xs font-medium text-stone-500 dark:text-zinc-400">
                   Social Science Folio 087 · Offline App
                 </p>
                 <h3 id="pwa-install-title" className="text-lg font-semibold font-editorial mt-0.5">
@@ -72,15 +72,17 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
                 type="button"
                 onClick={() => setShowGuide(false)}
                 aria-label="Close install instructions"
-                className="p-1 text-stone-500 hover:text-[#171513] cursor-pointer"
+                className="p-1 text-stone-500 dark:text-zinc-400 hover:text-[#171513] dark:hover:text-zinc-100 cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
             {isIOS ? (
-              <div className="space-y-2 text-sm text-stone-700 leading-relaxed">
-                <p className="font-semibold text-[#171513]">Install on iPhone or iPad (Safari)</p>
+              <div className="space-y-2 text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                <p className="font-semibold text-[#171513] dark:text-zinc-100">
+                  Install on iPhone or iPad (Safari)
+                </p>
                 <ol className="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm">
                   <li>
                     Open the shared app URL directly in <strong>Safari</strong> (outside any embedded preview frame).
@@ -94,9 +96,9 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
                 </ol>
               </div>
             ) : (
-              <div className="space-y-3 text-xs sm:text-sm text-stone-700 leading-relaxed">
-                <div className="bg-white border border-[#E5E0D5] rounded-lg p-3.5 space-y-1.5">
-                  <p className="font-semibold text-[#171513]">
+              <div className="space-y-3 text-xs sm:text-sm text-stone-700 dark:text-zinc-300 leading-relaxed">
+                <div className="bg-white dark:bg-zinc-800/80 border border-[#E5E0D5] dark:border-zinc-700 rounded-lg p-3.5 space-y-1.5">
+                  <p className="font-semibold text-[#171513] dark:text-zinc-100">
                     1. Instant Android / Desktop Install (Offline Ready)
                   </p>
                   <p>
@@ -106,8 +108,8 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
                   </p>
                 </div>
 
-                <div className="bg-white border border-[#E5E0D5] rounded-lg p-3.5 space-y-1.5">
-                  <p className="font-semibold text-[#171513]">
+                <div className="bg-white dark:bg-zinc-800/80 border border-[#E5E0D5] dark:border-zinc-700 rounded-lg p-3.5 space-y-1.5">
+                  <p className="font-semibold text-[#171513] dark:text-zinc-100">
                     2. Publish to Google Play Store (.aab)
                   </p>
                   <p>
@@ -123,7 +125,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({
               <button
                 type="button"
                 onClick={() => setShowGuide(false)}
-                className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors cursor-pointer"
+                className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] dark:bg-sky-600 dark:hover:bg-sky-500 rounded-lg transition-colors cursor-pointer"
               >
                 Got it
               </button>

@@ -246,24 +246,24 @@ export const IndiaMapSvg: React.FC<IndiaMapSvgProps> = ({
   const pinScale = regionZoom === 'all' ? 1 : 0.62;
 
   return (
-    <div className="relative w-full bg-[#EFF5F9] border border-[#DDD6C8] rounded-xl overflow-hidden">
+    <div className="relative w-full bg-[#EFF5F9] dark:bg-zinc-900/90 border border-[#DDD6C8] dark:border-zinc-700/80 rounded-xl overflow-hidden shadow-xs">
       {/* Top Cartographic Control Strip */}
-      <div className="px-3.5 py-2.5 bg-white/95 border-b border-[#E5E0D5] flex flex-wrap items-center justify-between gap-2 text-xs">
-        <div className="text-stone-700 font-medium min-w-0 truncate">
+      <div className="px-3.5 py-2.5 bg-white/95 dark:bg-zinc-900/90 border-b border-[#E5E0D5] dark:border-zinc-700/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div className="text-stone-700 dark:text-zinc-200 font-medium min-w-0 truncate">
           {hoveredState ? (
             <span>
               State / UT:{' '}
-              <strong className="text-[#1E3A8A]">
+              <strong className="text-[#1E3A8A] dark:text-sky-400">
                 {hoveredState} ({STATE_ABBR[hoveredState] || ''})
               </strong>
             </span>
           ) : selectedStateFilter ? (
             <span>
               Filtered State:{' '}
-              <strong className="text-[#1E3A8A]">{selectedStateFilter}</strong>
+              <strong className="text-[#1E3A8A] dark:text-sky-400">{selectedStateFilter}</strong>
             </span>
           ) : (
-            <span className="text-stone-500">
+            <span className="text-stone-500 dark:text-zinc-400">
               {onSelectState
                 ? 'Click any state to filter sites · Use region zoom for dense clusters'
                 : 'Hover any state to inspect its border & name'}
@@ -272,7 +272,7 @@ export const IndiaMapSvg: React.FC<IndiaMapSvgProps> = ({
         </div>
 
         <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-          <div className="flex items-center gap-0.5 p-0.5 bg-[#F5F2EB] rounded-md">
+          <div className="flex items-center gap-0.5 p-0.5 bg-[#F5F2EB] dark:bg-zinc-800 rounded-md">
             {(
               [
                 ['all', 'All'],
@@ -289,8 +289,8 @@ export const IndiaMapSvg: React.FC<IndiaMapSvgProps> = ({
                 title={`Zoom: ${key.toUpperCase()}`}
                 className={`px-2 py-0.5 text-[11px] font-mono font-medium rounded transition-colors cursor-pointer ${
                   regionZoom === key
-                    ? 'bg-white text-[#1E3A8A] shadow-xs'
-                    : 'text-stone-600 hover:text-[#171513]'
+                    ? 'bg-white dark:bg-zinc-700 text-[#1E3A8A] dark:text-sky-300 shadow-xs'
+                    : 'text-stone-600 dark:text-zinc-300 hover:text-[#171513] dark:hover:text-zinc-100'
                 }`}
               >
                 {label}
@@ -301,7 +301,7 @@ export const IndiaMapSvg: React.FC<IndiaMapSvgProps> = ({
           <button
             type="button"
             onClick={() => setShowStateAbbrs((prev) => !prev)}
-            className="px-2.5 py-1 text-[11px] font-medium text-stone-700 bg-[#F5F2EB] hover:bg-[#EAE4D7] rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            className="px-2.5 py-1 text-[11px] font-medium text-stone-700 dark:text-zinc-200 bg-[#F5F2EB] dark:bg-zinc-800 hover:bg-[#EAE4D7] dark:hover:bg-zinc-700 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             {showStateAbbrs ? 'Hide Codes' : 'State Codes'}
           </button>

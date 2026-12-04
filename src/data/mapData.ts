@@ -1,4 +1,5 @@
 import { IndiaMapItem, IndirectMapQuestion, MapCategory } from '../types/syllabus';
+import { buildExpandedIndirectBank } from '../utils/mapQuestionGenerator';
 import { projectLonLat } from './indiaProjection';
 
 export { projectLonLat };
@@ -1295,8 +1296,8 @@ export const ALL_MAP_ITEMS: IndiaMapItem[] = [
   ),
 ];
 
-// Competitive Indirect-Style Identification Questions (25 tough Board & Topper Traps)
-export const INDIRECT_MAP_QUESTIONS: IndirectMapQuestion[] = [
+// Competitive Indirect-Style Identification Questions (25 hand-crafted + expanded 160-question bank)
+export const CURATED_INDIRECT_MAP_QUESTIONS: IndirectMapQuestion[] = [
   {
     id: 'ind-1',
     difficulty: 'Board Standard',
@@ -1673,3 +1674,8 @@ export const INDIRECT_MAP_QUESTIONS: IndirectMapQuestion[] = [
     hint: 'West Bengal coastal subsidiary port (below Calcutta).',
   },
 ];
+
+export const INDIRECT_MAP_QUESTIONS: IndirectMapQuestion[] = buildExpandedIndirectBank(
+  ALL_MAP_ITEMS,
+  CURATED_INDIRECT_MAP_QUESTIONS
+);

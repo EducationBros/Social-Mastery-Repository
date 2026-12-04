@@ -178,7 +178,7 @@ export const POLSCI_CHAPTERS: ChapterData[] = [
           points: [
             '**Linguistic States (1950s)**: Initially feared to divide India, creating states by language actually made administration easier and **strengthened national unity**.',
             '**Language Policy**: Constitution named no "national language". **Hindi** is **official language** (~44% mother tongue); **22 Scheduled Languages** (8th Schedule); **English** continued for official use post-1965 alongside Hindi.',
-            '**Centre–State Relations (Post-1990)**: Rise of regional parties and **coalition governments** at the Centre created a new culture of power-sharing and respect for state autonomy (backed by Supreme Court curbs on arbitrary President’s Rule).',
+            '**Centre–State Relations (Post-1990) & Delimitation Balance**: Rise of regional parties and **coalition governments** at the Centre created a new culture of power-sharing and respect for state autonomy. Under **Article 82**, the **Delimitation Commission of India** (a non-permanent statutory body headed by a retired Supreme Court judge) redraws constituency boundaries after censuses; after the **84th Amendment (2001)** freeze expired post-2026, Parliament in **December 2026** passed the **Constitution (132nd Amendment) Bill** raising Lok Sabha ceiling from **550 to 850** uniformly while extending the 1971 inter-state share freeze until **2051** to protect federal equity.',
             '**1992 Decentralisation Amendment (3rd Tier)**: (1) **Mandatory regular elections** to local bodies; (2) Seats reserved for **SCs, STs, OBCs**; (3) **At least 1/3rd (33%) seats reserved for women**; (4) Independent **State Election Commission** created; (5) State govts required to share powers & revenue with local bodies. **Rural** = *Gram Panchayat* → *Panchayat Samiti (Block)* → *Zilla Parishad (District)*; **Urban** = *Municipalities* (towns) & *Municipal Corporations* (Mayor in big cities).',
           ],
         },
@@ -293,7 +293,7 @@ export const POLSCI_CHAPTERS: ChapterData[] = [
           points: [
             '**Sexual Division of Labour**: Women do all unpaid housework while men do paid work outside—when paid (cooking/tailoring in hotels), men readily do it.',
             '**Patriarchy & Reality (NCERT Metrics)**: Literacy rate (**54% women vs 76% men** in 2011 Census); **Equal Remuneration Act (1976)** mandates equal wages for equal work, yet women earn less; skewed **child sex ratio (919 girls per 1,000 boys, 2011)** due to son preference.',
-            '**Political Representation**: Women in Lok Sabha stayed low (**14.36% in 2019**; <5% in state assemblies). **1/3rd reservation** existed in Panchayats/Municipalities; **Nari Shakti Vandan Adhiniyam (Women’s Reservation Act, 2023)** mandates **33% reservation** in Lok Sabha, State Assemblies, and Delhi Assembly.',
+            '**Political Representation & 2026 Delimitation Link**: Women in Lok Sabha stayed low (**14.36% in 2019**; <5% in state assemblies). **1/3rd reservation** existed in Panchayats/Municipalities; **Nari Shakti Vandan Adhiniyam (106th Amendment Act, 2023)** mandates **33% reservation** in Lok Sabha, State Assemblies, and Delhi Assembly—legally tied to a Delimitation Commission exercise. In **December 2026**, Parliament passed the **132nd Amendment Bill** and **Delimitation (Second) Bill, 2026** (expanding Lok Sabha 550 → 850 & Assemblies 500 → 650 uniformly) to operationalise the 33% quota.',
           ],
         },
         {

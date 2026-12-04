@@ -1,7 +1,7 @@
 import React from 'react';
 import { Moon, Sun } from 'lucide-react';
 
-export type AppTab = 'notes' | 'map-lab' | 'board-drill' | 'ncert-guide';
+export type AppTab = 'notes' | 'map-lab' | 'board-drill' | 'delimitation' | 'ncert-guide';
 
 interface HeaderProps {
   activeTab: AppTab;
@@ -22,6 +22,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'notes', label: 'Study Notes' },
     { id: 'map-lab', label: 'Map Mastery' },
     { id: 'board-drill', label: 'Board Drills' },
+    { id: 'delimitation', label: 'Delimitation 2026' },
     { id: 'ncert-guide', label: 'NCERT Guide' },
   ];
 
@@ -29,7 +30,7 @@ export const Header: React.FC<HeaderProps> = ({
     <header
       className={`sticky top-0 z-30 backdrop-blur-md border-b transition-colors ${
         isDarkMode
-          ? 'bg-[#18181b]/90 border-zinc-800 text-zinc-100'
+          ? 'bg-zinc-950/82 border-zinc-800 text-zinc-100'
           : 'bg-[#FBF9F5]/88 border-[#E5E0D5] text-[#171513]'
       }`}
     >
@@ -61,7 +62,9 @@ export const Header: React.FC<HeaderProps> = ({
                 onClick={() => onChangeTab(item.id)}
                 className={`text-xs sm:text-sm font-medium py-1.5 border-b-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   isActive
-                    ? 'border-[#1E3A8A] text-[#1E3A8A]'
+                    ? isDarkMode
+                      ? 'border-sky-400 text-sky-400'
+                      : 'border-[#1E3A8A] text-[#1E3A8A]'
                     : isDarkMode
                     ? 'border-transparent text-zinc-400 hover:text-zinc-100 hover:border-zinc-600'
                     : 'border-transparent text-stone-600 hover:text-[#171513] hover:border-stone-300'
@@ -81,7 +84,7 @@ export const Header: React.FC<HeaderProps> = ({
             aria-label="Toggle dark mode"
             className={`p-2 rounded-lg border transition-colors cursor-pointer ${
               isDarkMode
-                ? 'bg-zinc-800 border-zinc-700 text-amber-400 hover:bg-zinc-700'
+                ? 'bg-zinc-900 border-zinc-700 text-amber-400 hover:bg-zinc-800'
                 : 'bg-white border-[#DDD6C8] text-stone-700 hover:bg-stone-50'
             }`}
           >
@@ -91,7 +94,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="hidden sm:flex items-center">
             <button
               onClick={onStartQuickDrill}
-              className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+              className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] dark:bg-sky-600 dark:hover:bg-sky-500 rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
             >
               2027 Mock Drill
             </button>

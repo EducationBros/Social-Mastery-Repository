@@ -308,13 +308,13 @@ function buildAnalysisReportPdf() {
 function buildPredictedBankPdf() {
   const doc = createDoc(
     'CBSE Class 10 Social Science (087) - Original Predicted Question Bank (2027)',
-    '20 Evidence-Based Original Practice Questions Across All 4 Disciplines + Separate Marking Scheme Appendix'
+    `${ORIGINAL_PREDICTED_QUESTION_BANK.length} Evidence-Based Original Practice Questions Across All 4 Disciplines + Separate Marking Scheme Appendix`
   );
 
   let y = 33;
   y = writeWrapped(
     doc,
-    'Disclaimer: All 20 questions below are 100% original practice items constructed from recurring 2016-2026 CBSE core concepts and 2025-27 competency patterns. They are NOT leaked or guaranteed 2027 questions. Attempt questions first before turning to the Marking Points Appendix.',
+    `Disclaimer: All ${ORIGINAL_PREDICTED_QUESTION_BANK.length} questions below are 100% original practice items constructed from recurring 2016-2026 CBSE core concepts and 2025-27 competency patterns. They are NOT leaked or guaranteed 2027 questions. Attempt questions first before turning to the Marking Points Appendix.`,
     14,
     y,
     182,
