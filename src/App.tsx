@@ -101,17 +101,23 @@ export function App() {
       {/* Scenic Social Science Wallpaper Layer */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden no-print" aria-hidden="true">
         <img
-          src="/src/assets/images/social_science_wallpaper_1796310524268.jpg"
+          src={
+            isDarkMode
+              ? '/src/assets/images/dark_mode_social_science_wallpaper_1796388111677.jpg'
+              : '/src/assets/images/social_science_wallpaper_1796310524268.jpg'
+          }
           alt=""
           referrerPolicy="no-referrer"
-          className={`w-full h-full object-cover object-center transition-opacity ${
-            isDarkMode ? 'opacity-30 mix-blend-overlay' : 'opacity-90 scale-[1.01]'
+          className={`w-full h-full object-cover object-center transition-all ${
+            isDarkMode
+              ? 'opacity-65 brightness-90 contrast-110 saturate-100 scale-[1.01]'
+              : 'opacity-90 scale-[1.01]'
           }`}
         />
         <div
           className={`absolute inset-0 ${
             isDarkMode
-              ? 'bg-zinc-950/85'
+              ? 'bg-zinc-950/65'
               : 'bg-[radial-gradient(circle_at_12%_18%,rgba(194,65,12,0.18),transparent_45%),radial-gradient(circle_at_88%_16%,rgba(13,148,136,0.20),transparent_45%),radial-gradient(circle_at_50%_86%,rgba(30,58,138,0.18),transparent_50%),linear-gradient(180deg,rgba(251,249,245,0.18)_0%,rgba(251,249,245,0.34)_100%)]'
           }`}
         />
