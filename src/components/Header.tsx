@@ -1,4 +1,5 @@
 import React from 'react';
+import { Moon, Sun } from 'lucide-react';
 
 export type AppTab = 'notes' | 'map-lab' | 'board-drill' | 'ncert-guide';
 
@@ -6,12 +7,16 @@ interface HeaderProps {
   activeTab: AppTab;
   onChangeTab: (tab: AppTab) => void;
   onStartQuickDrill: () => void;
+  isDarkMode: boolean;
+  onToggleDarkMode: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
   activeTab,
   onChangeTab,
   onStartQuickDrill,
+  isDarkMode,
+  onToggleDarkMode,
 }) => {
   const navItems: { id: AppTab; label: string }[] = [
     { id: 'notes', label: 'Study Notes' },
@@ -21,7 +26,13 @@ export const Header: React.FC<HeaderProps> = ({
   ];
 
   return (
-    <header className="sticky top-0 z-30 bg-[#FBF9F5]/88 backdrop-blur-md border-b border-[#E5E0D5]">
+    <header
+      className={`sticky top-0 z-30 backdrop-blur-md border-b transition-colors ${
+        isDarkMode
+          ? 'bg-[#18181b]/90 border-zinc-800 text-zinc-100'
+          : 'bg-[#FBF9F5]/88 border-[#E5E0D5] text-[#171513]'
+      }`}
+    >
       <div
         aria-hidden="true"
         className="h-1 w-full bg-gradient-to-r from-[#C2410C] via-[#0F766E] via-[#1E3A8A] to-[#D97706]"
@@ -30,7 +41,9 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Zone 1: Single-line Brand Wordmark */}
         <button
           onClick={() => onChangeTab('notes')}
-          className="text-lg sm:text-xl font-semibold tracking-tight text-[#171513] whitespace-nowrap shrink-0 font-editorial cursor-pointer"
+          className={`text-lg sm:text-xl font-semibold tracking-tight whitespace-nowrap shrink-0 font-editorial cursor-pointer ${
+            isDarkMode ? 'text-zinc-100' : 'text-[#171513]'
+          }`}
         >
           Social Science Folio 087
         </button>
@@ -49,6 +62,8 @@ export const Header: React.FC<HeaderProps> = ({
                 className={`text-xs sm:text-sm font-medium py-1.5 border-b-2 transition-colors whitespace-nowrap shrink-0 cursor-pointer ${
                   isActive
                     ? 'border-[#1E3A8A] text-[#1E3A8A]'
+                    : isDarkMode
+                    ? 'border-transparent text-zinc-400 hover:text-zinc-100 hover:border-zinc-600'
                     : 'border-transparent text-stone-600 hover:text-[#171513] hover:border-stone-300'
                 }`}
               >
@@ -58,14 +73,29 @@ export const Header: React.FC<HeaderProps> = ({
           })}
         </nav>
 
-        {/* Zone 3: 1 Primary CTA */}
-        <div className="hidden sm:flex items-center shrink-0">
+        {/* Zone 3: Actions & Dark Mode Toggle */}
+        <div className="flex items-center gap-2.5 shrink-0">
           <button
-            onClick={onStartQuickDrill}
-            className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            type="button"
+            onClick={onToggleDarkMode}
+            aria-label="Toggle dark mode"
+            className={`p-2 rounded-lg border transition-colors cursor-pointer ${
+              isDarkMode
+                ? 'bg-zinc-800 border-zinc-700 text-amber-400 hover:bg-zinc-700'
+                : 'bg-white border-[#DDD6C8] text-stone-700 hover:bg-stone-50'
+            }`}
           >
-            2027 Mock Drill
+            {isDarkMode ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
+
+          <div className="hidden sm:flex items-center">
+            <button
+              onClick={onStartQuickDrill}
+              className="px-4 py-2 text-xs font-medium text-white bg-[#1E3A8A] hover:bg-[#172554] rounded-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              2027 Mock Drill
+            </button>
+          </div>
         </div>
       </div>
     </header>

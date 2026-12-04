@@ -19,6 +19,14 @@ export function App() {
   const [mapItemId, setMapItemId] = useState<string | null>(null);
   const [drillInitialMode, setDrillInitialMode] = useState<DrillMode>('intelligence-hub');
   const [drillResetTick, setDrillResetTick] = useState(0);
+  const [isDarkMode, setIsDarkMode] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem('cbse-087-dark-mode');
+      return saved ? JSON.parse(saved) as boolean : false;
+    } catch {
+      return false;
+    }
+  });
   const [revisedIds, setRevisedIds] = useState<string[]>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
@@ -27,6 +35,14 @@ export function App() {
       return [];
     }
   });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem('cbse-087-dark-mode', JSON.stringify(isDarkMode));
+    } catch {
+      // ignore
+    }
+  }, [isDarkMode]);
 
   useEffect(() => {
     try {
@@ -75,16 +91,30 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col relative text-[#171513] bg-gradient-to-br from-[#FDE68A]/60 via-[#E0F2FE] to-[#FECDD3]/60">
+    <div
+      className={`min-h-screen flex flex-col relative transition-colors ${
+        isDarkMode
+          ? 'bg-[#121212] text-zinc-100'
+          : 'text-[#171513] bg-gradient-to-br from-[#FDE68A]/60 via-[#E0F2FE] to-[#FECDD3]/60'
+      }`}
+    >
       {/* Scenic Social Science Wallpaper Layer */}
       <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden no-print" aria-hidden="true">
         <img
           src="/src/assets/images/social_science_wallpaper_1796310524268.jpg"
           alt=""
           referrerPolicy="no-referrer"
-          className="w-full h-full object-cover object-center opacity-90 scale-[1.01]"
+          className={`w-full h-full object-cover object-center transition-opacity ${
+            isDarkMode ? 'opacity-30 mix-blend-overlay' : 'opacity-90 scale-[1.01]'
+          }`}
         />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_12%_18%,rgba(194,65,12,0.18),transparent_45%),radial-gradient(circle_at_88%_16%,rgba(13,148,136,0.20),transparent_45%),radial-gradient(circle_at_50%_86%,rgba(30,58,138,0.18),transparent_50%),linear-gradient(180deg,rgba(251,249,245,0.18)_0%,rgba(251,249,245,0.34)_100%)]" />
+        <div
+          className={`absolute inset-0 ${
+            isDarkMode
+              ? 'bg-zinc-950/85'
+              : 'bg-[radial-gradient(circle_at_12%_18%,rgba(194,65,12,0.18),transparent_45%),radial-gradient(circle_at_88%_16%,rgba(13,148,136,0.20),transparent_45%),radial-gradient(circle_at_50%_86%,rgba(30,58,138,0.18),transparent_50%),linear-gradient(180deg,rgba(251,249,245,0.18)_0%,rgba(251,249,245,0.34)_100%)]'
+          }`}
+        />
       </div>
 
       <Header
@@ -102,6 +132,8 @@ export function App() {
           setActiveTab('board-drill');
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
+        isDarkMode={isDarkMode}
+        onToggleDarkMode={() => setIsDarkMode((prev) => !prev)}
       />
 
       <main className="flex-1 relative z-10">
